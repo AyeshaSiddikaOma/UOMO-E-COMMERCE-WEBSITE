@@ -1,0 +1,329 @@
+/* all common css starts here */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: jost;
+
+}
+ul li {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+.container{
+  width:1170px;
+  margin:0 auto;
+}
+/* all common css ends here*/
+#header{
+  width:100%;
+  padding:20px 0;
+  position: fixed;
+  top:0;
+  right:0;
+  background-color: white;
+  z-index:2;
+
+  
+}
+.menu{
+  display: flex;
+}
+.menu .logo{
+  width:15%;
+}
+.menu ul{
+    display: flex;
+    column-gap:20px;
+    width:65%;
+}
+.menu .icon{
+  width:20%;
+  display: flex;
+  column-gap:20px;
+  justify-content: end;
+  color:black;
+}
+.menu ul li a,.menu .icon a i{
+    color:black;
+
+}
+.menu ul li a{
+  position: relative;
+}
+
+.menu ul li a:hover::before{
+  position:absolute;
+  width:50%;
+  height:2px;
+  margin-top:25px;
+  background:red;
+  content:"";
+
+}
+/* header part ends here */
+/* banner part starts here */
+#banner{
+  width:100%;
+  padding-top:360px ;
+  padding-bottom:255px;
+  background:url(../images/banckground.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size:cover;
+}
+#banner h1{
+  width:840px;
+  font-size: 70px;
+  line-height: 80px;
+  font-weight:normal;
+  padding:30px 0;
+}
+#banner h4{
+  text-decoration: underline;
+}
+#banner h5{
+  margin-left:80px;
+  color:red;
+  font-size: x-large;
+  position: relative;
+  
+  
+}
+#banner h5::before{
+  position:absolute;
+  top:20px;
+  margin-left:-50px;
+  width:50px;
+  height:2px;
+  background-color: red;
+  content:"";
+  z-index:1;
+
+}
+/* banner part ends here */
+/* the part after banner part starts here */
+#after-banner{
+  width:100%;
+  padding-bottom:100px;
+  margin-top:200px;
+}
+.flex-left,.flex-right{
+  width:50%;
+}
+.flex-left img,.flex-right img{
+  width:100%;
+  height:auto;
+}
+.after-banner-flex{
+  display:flex;
+  column-gap:20px;
+}
+.after-banner-flex .bottom-flex{
+  margin-top:10px;
+  display:flex;
+  column-gap:20px;
+}
+/* trend part starts here */
+#trend{
+  width:100%;
+}
+.trend-heading{
+  text-align: center;
+  padding-bottom: 50px;
+}
+.trend-heading h2{
+  padding-top:120px;
+  padding-bottom:40px;
+  font-size:35px;
+  font-weight: 400;
+}
+.trend-heading ul{
+  display:flex;
+  justify-content: center;
+  column-gap:20px;
+}
+.trend-heading ul li a{
+  color:black;
+  position:relative;
+}
+
+.trend-heading ul li a:hover::before{
+  position:absolute;
+  width:70%;
+  height:2px;
+  background:black;
+  top:20px;
+  content:"";
+}
+
+.trend-item-flex{
+  display:flex;
+  column-gap: 30px;
+
+}
+.item-image img{
+  width:100%;
+}
+.item-one{
+  width:20%;
+
+}
+.item-info{
+  width:100%;
+  padding:10px 0;
+  margin-top:-7px;
+}
+.item-info .top-flex{
+display: flex;
+justify-content: space-between;
+}
+.see-button{
+  text-align: center;
+}
+.see-button .see{
+  color:black;
+  font-weight: 700;
+ 
+}
+.see{
+ position: relative;
+}
+.see:hover::before{
+  position: absolute;
+  top:30px;
+  width:50%;
+  height:2px;
+  background: black;
+  content: "";
+}
+/* trend part ends here */
+/* spring collection starts here */
+#spring{
+  width:100%;
+  background: url(../images/coat.png);
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position:center;
+  padding:200px 0;
+  margin-top: 80px;
+  
+}
+#spring h2{
+    width:700px;
+    font-size: 70px;
+
+}
+#spring .flex{
+  padding-top:50px;
+  display:flex;
+  justify-content:space-between;
+  width:300px;
+
+}
+#spring .red{
+  position:relative;
+  margin-left:50px;
+  color:red;
+}
+#spring .red:hover::before{
+  position:absolute;
+  top:35%;
+  left:-30%;
+  width:30%;
+  height:2px;
+  background-color:red;
+  content:"";
+  
+
+}
+/* red part starts here */
+#red{
+  width:100%;
+  margin-top:100px;
+  margin-bottom:100px;
+}
+
+.box-flex{
+  display:flex;
+  justify-content: space-evenly;
+}
+#red .left{
+  width:45%;
+}
+.box-flex .left img,.box-flex img{
+  width:100%;
+  height:auto;
+}
+#red .right{
+  width:45%;
+}
+/* red part ends here */
+/* edition part starts here */
+#edition{
+  width:100%;
+}
+.headline h2{
+  text-align: center;
+  padding-top:88px;
+  padding-bottom:20px;
+}
+/* edition part ends here */
+/* blank part starts here */
+#blank{
+  width:100%;
+}
+#blank h2{
+text-align: center;
+padding-top:80px;
+padding-bottom:40px;
+}
+#blank .blank-flex{
+  display:flex;
+  justify-content: space-between;
+}
+.blank-img{
+  width:16%;
+}
+.blank-img img{
+  width:100%;
+  height:auto;
+}
+/* black part ends here */
+#feature{
+  width:100%;
+  padding:100px 0;
+}
+.feature-flex{
+  display:flex;
+  justify-content: space-between;
+  text-align: center;
+}
+.feature i{
+  padding-bottom:20px;
+  font-size:20px;
+}
+.feature h3{
+  font-size:18px;
+}
+/* footer part starts here */
+#footer{
+  width:100%;
+  background-color: #CFCDCD;
+  padding:100px 0;
+}
+.footer-flex a{
+  display: block;
+  color: black;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+.footer-flex{
+  display:flex;
+  column-gap:30px;
+  
+}
+.footer-flex div{
+  width:30%;
+}
